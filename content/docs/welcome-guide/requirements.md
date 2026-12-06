@@ -276,6 +276,30 @@ You can download and install these packages through `apt`.
 sudo apt install libglu1-mesa-dev libxcb-randr0-dev libxcb-xinerama0 libxcb-xinput0 libxcb-xinput-dev libxcb-xfixes0-dev libxcb-xkb-dev libxcb-keysyms1-dev libxkbcommon-dev libxkbcommon-x11-dev libfontconfig1-dev libpcre2-16-0 zlib1g-dev mesa-common-dev libunwind-dev libzstd-dev pkg-config
 ```
 
+Additional dependencies for building projects using a prebuilt O3DE engine (Wayland):
+
+*   libwayland-dev
+*   libwayland-cursor0
+*   libwayland-bin
+
+You can download and install these packages through `apt`.
+
+```shell
+sudo apt install libwayland-dev libwayland-cursor0 libwayland-bin
+```
+
+Additional dependencies for building O3DE from source (Wayland):
+
+*   libwayland-dev
+*   libwayland-cursor0
+*   wayland-protocols
+*   libwayland-bin
+
+You can download and install these packages through `apt`.
+```shell
+sudo apt install libwayland-dev libwayland-cursor0 wayland-protocols libwayland-bin
+```
+
 ### Ninja Build System (Optional)
 
 By default, CMake uses Unix Makefiles for building O3DE. O3DE supports multiple build configurations (debug, profile, and release), which you specify when building O3DE. Unix Makefiles only supports single-configuration builds, so you must determine which configuration you want to build when you generate the project. All project builds are based on that configuration. In order to change the build configuration, you need to regenerate the project with the different configuration. This process restricts O3DE's support for multiple-configuration builds and slows down building workflows.
