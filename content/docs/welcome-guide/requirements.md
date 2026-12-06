@@ -269,12 +269,35 @@ O3DE also requires some additional library packages to be installed:
 * libunwind-dev
 * libzstd-dev
 * pkg-config
-* libwayland-dev
 
 You can download and install these packages through `apt`.
 
 ```shell
 sudo apt install libglu1-mesa-dev libxcb-randr0-dev libxcb-xinerama0 libxcb-xinput0 libxcb-xinput-dev libxcb-xfixes0-dev libxcb-xkb-dev libxcb-keysyms1-dev libxkbcommon-dev libxkbcommon-x11-dev libfontconfig1-dev libpcre2-16-0 zlib1g-dev mesa-common-dev libunwind-dev libzstd-dev pkg-config libwayland-dev
+```
+
+Additional dependencies for building projects using a prebuilt O3DE engine (Wayland):
+
+*   libwayland-dev
+*   libwayland-cursor0
+*   libwayland-bin
+
+You can download and install these packages through `apt`.
+
+```shell
+sudo apt install libwayland-dev libwayland-cursor0 libwayland-bin
+```
+
+Additional dependencies for building O3DE from source (Wayland):
+
+*   libwayland-dev
+*   libwayland-cursor0
+*   wayland-protocols
+*   libwayland-bin
+
+You can download and install these packages through `apt`.
+```shell
+sudo apt install libwayland-dev libwayland-cursor0 wayland-protocols libwayland-bin
 ```
 
 ### Ninja Build System (Optional)
