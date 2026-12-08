@@ -61,6 +61,7 @@ The following components are grouped by type as they appear in the O3DE Editor.
 | [Entity Reference](/docs/user-guide/components/reference/atom/entity-reference/) | Allows you to provide an entity with references to other entities. |
 | [Exposure Control](/docs/user-guide/components/reference/atom/exposure-control/) | Adjusts the amount of light the camera exposes in the scene. |
 | [Global Skylight (IBL)](/docs/user-guide/components/reference/atom/global-skylight-ibl/) | Creates an image-based global illumination effect that calculates light for a scene using an HDR skybox image. |
+| [Gradient Global Illumination (IBL)](/docs/user-guide/components/reference/atom/gradient-global-illumination/) | Creates ambient image-based lighting from a three-color gradient. |
 | [Grid](/docs/user-guide/components/reference/atom/grid/) | Adds a customizable grid to the scene. |
 | [HDRi Skybox](/docs/user-guide/components/reference/atom/hdri-skybox/) | Creates a skybox in your scene using an HDR image. |
 | [Light](/docs/user-guide/components/reference/atom/light) | Simulates soft studio light by creating various types of punctual and area lights. |
