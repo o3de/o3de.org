@@ -5,7 +5,7 @@ description: Learn how Open 3D Engine (O3DE) components fit into the Entity-Comp
 weight: 100
 ---
 
-**Open 3D Engine (O3DE)** is an *entity-component system (ECS)* engine. This means that rather than using a polymorphism system where objects derive from one another ("is-a" relationships), it instead uses composition ("has-a" relationships). A common polymorphism example is "a car *is a* vehicle", whereas a composition example is "a car *has the components of a* vehicle". Using composition makes it much easier to extend objects, design for reuse, and keep base implementations as flexible as possible for performance and ease of use.
+**Open 3D Engine (O3DE)** is an *component entity system (CES)* engine. This means that rather than using a polymorphism system where objects derive from one another ("is-a" relationships), it instead uses composition ("has-a" relationships). A common polymorphism example is "a car *is a* vehicle", whereas a composition example is "a car *has the components of a* vehicle". Using composition makes it much easier to extend objects, design for reuse, and keep base implementations as flexible as possible for performance and ease of use.
 
 Entities have no functionality by themselves; rather, they are essentially an ID and a container for components. An entity can contain any number or combination of components. Some components allow only one instance per entity, and some depend on other components to function.
 
@@ -46,3 +46,7 @@ The component lifecycle is straightforward. After initialization, component acti
 * **`Deactivate()`** -- (Required) When an entity is deactivated, it calls `Deactivate()` on all of its components. In the `Deactivate()` function, a component should release all resources and disconnect from all EBuses. The order of deactivation is the reverse of activation, so your component is deactivated before the components it depends on. Components should be completely dormant after deactivation, and they should be in more or less the same state that they are in after `Init()` is called.
 
 The remaining API operations of a component should be established by the EBus that it implements.
+
+{{<note>}}
+The owning Entity can be Activated and Deactivated any number of times during runtime.
+{{</note>}}

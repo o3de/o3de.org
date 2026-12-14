@@ -12,18 +12,18 @@ primary: true
 
 ## Current version of Open 3D Engine
 
-**Latest version**: 25.05.1, released on July 22, 2025.
+**Latest version**: 26.05.0, released on May 27, 2026.
 
-**Release Notes**: [O3DE 25.05.1 Release Notes](./2505-1-release-notes)
+**Release Notes**: [O3DE 26.05.0 Release Notes](./2605-0-release-notes)
 
 
 ### Download the latest version
 
-| Version                            | Binary download link                             |  Date of Release   |
-|------------------------------------|--------------------------------------------------|--------------------|
-| 25.05.1 \[Windows\] | [Download](https://o3debinaries.org/download/windows.html) | Jul 22, 2025 |
-| 25.05.1 \[Linux\] | [Download](https://o3debinaries.org/download/linux.html) | Jul 22, 2025 |
-| 25.05.1 \[Source code\] | [GitHub repository](https://github.com/o3de/o3de/tree/main) |  Jul 22, 2025 |
+| Version                 | Binary download link                                        | Date of Release |
+| ----------------------- | ----------------------------------------------------------- | --------------- |
+| 26.05.0 **Windows**     | [Download](https://o3debinaries.org/download/windows.html)  | May 27, 2026     |
+| 26.05.0 **Linux**       | [Download](https://o3debinaries.org/download/linux.html)    | May 27, 2026     |
+| 26.05.0 **Source code** | [GitHub repository](https://github.com/o3de/o3de/tree/main) | May 27, 2026     |
 
 
 ## Older versions
